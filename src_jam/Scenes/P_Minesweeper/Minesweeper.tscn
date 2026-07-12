@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://dgd4lqfbuhkni"]
+
+[ext_resource type="Script" uid="uid://cryf18jfu1o3v" path="res://Scenes/P_Minesweeper/Minesweeper.gd" id="1_wxtx1"]
+[ext_resource type="Script" uid="uid://dvdvsbrigyhb0" path="res://Scenes/P_Catch/TilingBackground.gd" id="2_nwqpx"]
+
+[node name="Minesweeper" type="Node2D" unique_id=525021546]
+script = ExtResource("1_wxtx1")
+verb = "Sweep!"
+metadata/_custom_type_script = "uid://dsedaxqwgt06j"
+
+[node name="BG" type="ColorRect" parent="." unique_id=1807717242]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+rotation = -0.2617994
+color = Color(0.8353757, 0.7684059, 0.9836193, 1)
+script = ExtResource("2_nwqpx")
+color2 = Color(0.6094814, 0.6188157, 0.9037964, 1)
+square_size = 128.0
+speed = Vector2(3, 12)

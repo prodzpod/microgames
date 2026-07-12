@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://ci3atksisktw6"]
+
+[ext_resource type="Script" uid="uid://cfxnbj33lkhew" path="res://Scenes/P_Catch/Catch.gd" id="1_lb20c"]
+[ext_resource type="Script" uid="uid://dvdvsbrigyhb0" path="res://Scenes/P_Catch/TilingBackground.gd" id="2_01nrc"]
+
+[sub_resource type="GDScript" id="GDScript_lb20c"]
+script/source = "extends Node2D
+func _draw() -> void:
+	draw_circle(Vector2.ZERO, get_parent().radius, Color.WHITE)
+"
+
+[node name="Catch" type="Node2D" unique_id=1500681665]
+script = ExtResource("1_lb20c")
+verb = "Catch!"
+time = 12.0
+metadata/_custom_type_script = "uid://dsedaxqwgt06j"
+
+[node name="BG" type="ColorRect" parent="." unique_id=772486017]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+rotation = 0.2617994
+color = Color(0.2609296, 0.5331714, 0.5313731, 1)
+script = ExtResource("2_01nrc")
+color2 = Color(0.37764487, 0.696403, 0.6960286, 1)
+square_size = 128.0
+speed = Vector2(12, 3)
+
+[node name="Circle" type="Node2D" parent="." unique_id=797664024]
+visible = false
+script = SubResource("GDScript_lb20c")

@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://stoxlp17fp0j"]
+
+[sub_resource type="GDScript" id="GDScript_pdyhn"]
+script/source = "extends Node2D
+func _draw() -> void:
+	draw_line(Vector2(-16, -16), Vector2(16, 16), Color.WHITE, 4)
+	draw_line(Vector2(16, -16), Vector2(-16, 16), Color.WHITE, 4)
+"
+
+[node name="Cross" type="Node2D"]
+script = SubResource("GDScript_pdyhn")

@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://eu40kpfty7gy"]
+
+[ext_resource type="Script" uid="uid://cwoncnybt52qi" path="res://Transitions/LinearTransition/LinearTransition.gd" id="1_0xdvp"]
+
+[node name="LinearTransition" type="ColorRect"]
+script = ExtResource("1_0xdvp")
+from = Vector2(-2880, -540)
+to = Vector2(960, -540)
+metadata/_custom_type_script = "uid://cwoncnybt52qi"

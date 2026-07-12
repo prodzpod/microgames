@@ -1,0 +1,187 @@
+[gd_scene load_steps=31 format=3 uid="uid://p0188exis4o0"]
+
+[ext_resource type="Script" uid="uid://bnijxn61yh0i1" path="res://Scenes/Inflate/Inflate.gd" id="1_wgd18"]
+[ext_resource type="Texture2D" uid="uid://dpqyn85k8irqk" path="res://Assets/Inflate/Images/background/bg.0001.png" id="2_dsgki"]
+[ext_resource type="Texture2D" uid="uid://yo7hscexw88q" path="res://Assets/Inflate/Images/dog/inflation.0001.png" id="2_e4boo"]
+[ext_resource type="Script" uid="uid://ce4ihr6g0wgcd" path="res://Assets/Inflate/GreenHeatButton.gd" id="2_q1ihw"]
+[ext_resource type="Texture2D" uid="uid://bee7l2qmywgyh" path="res://Assets/Inflate/Images/background/bg.0002.png" id="3_a7f5p"]
+[ext_resource type="Texture2D" uid="uid://b6c4qscaekrsi" path="res://Assets/Inflate/Images/dog/inflation.0002.png" id="3_dtxjn"]
+[ext_resource type="Texture2D" uid="uid://fs5g1odn68sw" path="res://Assets/Inflate/Images/background/bg.0003.png" id="4_6vvpx"]
+[ext_resource type="Texture2D" uid="uid://ddc5v1u1xt6qo" path="res://Assets/Inflate/Images/dog/inflation.0003.png" id="4_u3v4a"]
+[ext_resource type="Texture2D" uid="uid://dd34gn0kysuxb" path="res://Assets/Inflate/Images/background/bg.0004.png" id="5_02go5"]
+[ext_resource type="Texture2D" uid="uid://cywn0rw44iaob" path="res://Assets/Inflate/Images/dog/inflation.0004.png" id="5_3pw3k"]
+[ext_resource type="Texture2D" uid="uid://dqgmhgxqf3b8d" path="res://Assets/Inflate/Images/dog/inflation.0005.png" id="6_3o0rl"]
+[ext_resource type="Texture2D" uid="uid://dr7ltbgy24ykh" path="res://Assets/Inflate/Images/background/bg.0005.png" id="6_r6t0c"]
+[ext_resource type="Texture2D" uid="uid://d0g3bpvahsdah" path="res://Assets/Inflate/Images/dog/inflation.0006.png" id="7_jnjms"]
+[ext_resource type="Texture2D" uid="uid://r02e2aefi5vk" path="res://Assets/Inflate/Images/background/bg.0006.png" id="7_k1u88"]
+[ext_resource type="Texture2D" uid="uid://c8hmmp6oi624h" path="res://Assets/Inflate/Images/pump/pump.0001.png" id="8_dsgki"]
+[ext_resource type="Texture2D" uid="uid://dxlr6j31h3p2u" path="res://Assets/Inflate/Images/pump/pump.0002.png" id="9_a7f5p"]
+[ext_resource type="Texture2D" uid="uid://blprgnpbvl7jp" path="res://Assets/Inflate/Images/pump/pump.0003.png" id="10_6vvpx"]
+[ext_resource type="Texture2D" uid="uid://c34v45it4t516" path="res://Assets/Inflate/Images/hose/Hose.0001.png" id="11_02go5"]
+[ext_resource type="Texture2D" uid="uid://d0ckwn4xgiic2" path="res://Assets/Inflate/Images/hose/Hose.0002.png" id="12_r6t0c"]
+[ext_resource type="Texture2D" uid="uid://cow3ykqy80ese" path="res://Assets/Inflate/Images/hose/Hose.0003.png" id="13_k1u88"]
+[ext_resource type="Texture2D" uid="uid://dg1suf4bb7k06" path="res://Assets/Inflate/Images/hose/Hose.0004.png" id="14_r61yc"]
+[ext_resource type="Texture2D" uid="uid://b5jnvfflqjcje" path="res://Assets/Inflate/Images/hose/Hose.0005.png" id="15_d2w2p"]
+[ext_resource type="Texture2D" uid="uid://sqfxuhhu4tku" path="res://Assets/Inflate/Images/hose/Hose.0006.png" id="16_kyrd2"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_r61yc"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_dsgki")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_a7f5p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_6vvpx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_02go5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_r6t0c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_k1u88")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_i8bvy"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_e4boo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_dtxjn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_u3v4a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_3pw3k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_3o0rl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_jnjms")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ri4q7"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_dsgki")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_a7f5p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_6vvpx")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_s0qlh"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_02go5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_r6t0c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_k1u88")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_r61yc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_d2w2p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_kyrd2")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dsgki"]
+bg_color = Color(0, 0, 0, 0.6627451)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_a7f5p"]
+bg_color = Color(1, 1, 1, 1)
+
+[sub_resource type="Theme" id="Theme_6vvpx"]
+ProgressBar/font_sizes/font_size = 48
+ProgressBar/styles/background = SubResource("StyleBoxFlat_dsgki")
+ProgressBar/styles/fill = SubResource("StyleBoxFlat_a7f5p")
+
+[node name="Inflate" type="Node2D"]
+script = ExtResource("1_wgd18")
+verb = "Inflate the balloon!"
+time = 10.0
+metadata/_custom_type_script = "uid://dsedaxqwgt06j"
+
+[node name="Background" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_r61yc")
+
+[node name="Camera" type="Camera2D" parent="."]
+
+[node name="Dog" type="AnimatedSprite2D" parent="."]
+position = Vector2(77, 10)
+sprite_frames = SubResource("SpriteFrames_i8bvy")
+
+[node name="Pump" type="AnimatedSprite2D" parent="."]
+position = Vector2(-68, 9)
+sprite_frames = SubResource("SpriteFrames_ri4q7")
+
+[node name="Hose" type="AnimatedSprite2D" parent="."]
+position = Vector2(-72, 14)
+sprite_frames = SubResource("SpriteFrames_s0qlh")
+
+[node name="HitBox" type="Button" parent="."]
+visible = false
+z_index = 1
+offset_left = -795.0
+offset_top = 33.0
+offset_right = -187.0
+offset_bottom = 448.0
+script = ExtResource("2_q1ihw")
+metadata/_custom_type_script = "uid://ce4ihr6g0wgcd"
+
+[node name="ProgressBar" type="ProgressBar" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -815.0
+offset_top = -526.0
+offset_right = 815.0
+offset_bottom = -454.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 8
+size_flags_vertical = 4
+theme = SubResource("Theme_6vvpx")
+
+[node name="timer-backer" type="ColorRect" parent="."]
+offset_left = -960.0
+offset_top = 448.0
+offset_right = -494.0
+offset_bottom = 553.0
+color = Color(0, 0, 0, 1)

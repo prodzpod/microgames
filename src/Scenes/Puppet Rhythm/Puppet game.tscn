@@ -1,0 +1,207 @@
+[gd_scene load_steps=22 format=3 uid="uid://dvoliocavxuvd"]
+
+[ext_resource type="AudioStream" uid="uid://b3520m122rb6d" path="res://Scenes/Puppet Rhythm/Audio Assets/directional_audio.wav" id="1_8bbx5"]
+[ext_resource type="Texture2D" uid="uid://bqnmvghwigs4t" path="res://Scenes/Puppet Rhythm/Visual Assets/Illustration4653.png" id="1_ueou1"]
+[ext_resource type="Script" path="res://Scenes/Puppet Rhythm/Puppet Scripts/directional_audio.gd" id="2_k8jdh"]
+[ext_resource type="Texture2D" uid="uid://dqvvlbv7ejc3o" path="res://Scenes/Puppet Rhythm/Visual Assets/Illustration9877.png" id="2_t54vt"]
+[ext_resource type="Texture2D" uid="uid://d0xy3d0swx7dg" path="res://Scenes/Puppet Rhythm/Visual Assets/Illustration9877_2.png" id="3_8ssed"]
+[ext_resource type="Texture2D" uid="uid://3tifhvpo60im" path="res://Scenes/Puppet Rhythm/Visual Assets/Illustration490.png" id="4_svb6o"]
+[ext_resource type="Script" uid="uid://byhfqcvqtvs6b" path="res://Scenes/Puppet Rhythm/Puppet Rhythm.gd" id="5_k8jdh"]
+[ext_resource type="Script" path="res://Scenes/Puppet Rhythm/Puppet Scripts/winner_button.gd" id="5_x7l4g"]
+[ext_resource type="Texture2D" uid="uid://c12lemnv0mcr1" path="res://Scenes/Puppet Rhythm/Visual Assets/directional_manpu.png" id="7_8ssed"]
+[ext_resource type="Script" path="res://Scenes/Puppet Rhythm/Puppet Scripts/loser_button.gd" id="8_kr0ic"]
+[ext_resource type="Texture2D" uid="uid://du68muyj3bb8v" path="res://Scenes/Puppet Rhythm/Visual Assets/directional_manpu_flip.png" id="8_svb6o"]
+[ext_resource type="AudioStream" uid="uid://bo6hfvwiib3nx" path="res://Scenes/Puppet Rhythm/Audio Assets/puppet_conductor_start.ogg" id="9_svb6o"]
+[ext_resource type="AudioStream" uid="uid://cpxh7gp87mvv6" path="res://Scenes/Puppet Rhythm/Audio Assets/puppet_rhythm_winner.ogg" id="10_hk8pb"]
+[ext_resource type="Texture2D" uid="uid://dplrkneye77ns" path="res://Scenes/Puppet Rhythm/Visual Assets/puppet on hand.png" id="10_qjxeb"]
+[ext_resource type="AudioStream" uid="uid://cjw6p8lcvhj08" path="res://Scenes/Puppet Rhythm/Audio Assets/puppet_rhythm_loser.ogg" id="11_ov2i5"]
+[ext_resource type="AudioStream" uid="uid://bi61svi1b8kel" path="res://Scenes/Puppet Rhythm/Audio Assets/A Summer Evening at the Theater ASMR Ambience (Long Version).mp3" id="12_ov2i5"]
+[ext_resource type="Script" path="res://Scenes/Puppet Rhythm/Puppet Scripts/Right_Direction_Visible.gd" id="15_2513i"]
+[ext_resource type="Script" path="res://Scenes/Puppet Rhythm/Puppet Scripts/Left_Direction_Visible.gd" id="16_kr0ic"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hk8pb"]
+size = Vector2(442, 587)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x7l4g"]
+size = Vector2(377.5061, 1834.685)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ov2i5"]
+size = Vector2(610.3218, 1864.4102)
+
+[node name="Puppet_Rhythm" type="Node2D"]
+
+[node name="Directional_Audio" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("1_8bbx5")
+
+[node name="Button" type="Button" parent="Directional_Audio"]
+offset_right = 8.0
+offset_bottom = 8.0
+script = ExtResource("2_k8jdh")
+
+[node name="Start" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("9_svb6o")
+autoplay = true
+
+[node name="ASummerEveningAtTheTheaterAsmrAmbience(longVersion)" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("12_ov2i5")
+volume_db = -7.633
+autoplay = true
+parameters/looping = false
+
+[node name="Fade" type="ColorRect" parent="."]
+z_index = 2
+offset_left = -26.0
+offset_top = -23.0
+offset_right = 1949.0
+offset_bottom = 1076.0
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Fade"]
+autoplay = "new_animation"
+
+[node name="Puppet Hand" type="Area2D" parent="."]
+position = Vector2(1426, 1058)
+script = ExtResource("5_k8jdh")
+
+[node name="Winner" type="AudioStreamPlayer" parent="Puppet Hand"]
+stream = ExtResource("10_hk8pb")
+
+[node name="Winner_Button" type="Button" parent="Puppet Hand/Winner"]
+offset_right = 8.0
+offset_bottom = 8.0
+script = ExtResource("5_x7l4g")
+
+[node name="Loser" type="AudioStreamPlayer" parent="Puppet Hand"]
+stream = ExtResource("11_ov2i5")
+
+[node name="Loser_Button" type="Button" parent="Puppet Hand/Loser"]
+offset_right = 8.0
+offset_bottom = 8.0
+script = ExtResource("8_kr0ic")
+
+[node name="HitBox" type="CollisionShape2D" parent="Puppet Hand"]
+light_mask = 0
+position = Vector2(-90, -520.5)
+shape = SubResource("RectangleShape2D_hk8pb")
+
+[node name="Sprite2D" type="Sprite2D" parent="Puppet Hand"]
+z_index = 1
+position = Vector2(-236, 551)
+texture = ExtResource("10_qjxeb")
+
+[node name="The Stage" type="Sprite2D" parent="."]
+z_index = -1
+position = Vector2(958.5, 542.49994)
+scale = Vector2(1.0026042, 1.0138888)
+texture = ExtResource("2_t54vt")
+
+[node name="The Curtain" type="Sprite2D" parent="The Stage"]
+position = Vector2(30, -1)
+scale = Vector2(1.0270833, 1.0074074)
+texture = ExtResource("1_ueou1")
+
+[node name="Black Background" type="Sprite2D" parent="The Stage/The Curtain"]
+show_behind_parent = true
+z_index = -2
+position = Vector2(-32.612946, -0.4758072)
+scale = Vector2(0.9741418, 0.98992753)
+texture = ExtResource("3_8ssed")
+
+[node name="Audience 3" type="Sprite2D" parent="The Stage/The Curtain/Black Background"]
+position = Vector2(804, 3)
+scale = Vector2(0.26018518, 0.25677082)
+texture = ExtResource("4_svb6o")
+
+[node name="Audience 1" type="Sprite2D" parent="The Stage/The Curtain/Black Background"]
+position = Vector2(-89, -142)
+scale = Vector2(0.26018518, 0.25677082)
+texture = ExtResource("4_svb6o")
+
+[node name="Audience 2" type="Sprite2D" parent="The Stage/The Curtain/Black Background"]
+z_index = 1
+position = Vector2(389, -106)
+scale = Vector2(0.26018518, 0.25677082)
+texture = ExtResource("4_svb6o")
+
+[node name="DirectionalQueues" type="Node2D" parent="."]
+
+[node name="Right_Hurtbox" type="Area2D" parent="DirectionalQueues"]
+position = Vector2(1880.0002, 317.00006)
+scale = Vector2(0.6675393, 0.59792286)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DirectionalQueues/Right_Hurtbox"]
+visibility_layer = 0
+position = Vector2(-64.41553, 377.13898)
+shape = SubResource("RectangleShape2D_x7l4g")
+
+[node name="Left_Hurtbox" type="Area2D" parent="DirectionalQueues"]
+position = Vector2(713.00006, 171.00002)
+scale = Vector2(0.6832461, 0.61869437)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DirectionalQueues/Left_Hurtbox"]
+visibility_layer = 0
+position = Vector2(-761.80457, 645.31055)
+shape = SubResource("RectangleShape2D_ov2i5")
+
+[node name="Rights" type="Node2D" parent="DirectionalQueues"]
+visible = false
+
+[node name="Right_One" type="Sprite2D" parent="DirectionalQueues/Rights"]
+position = Vector2(1015.00006, 185.00002)
+scale = Vector2(0.66753924, 0.59792286)
+texture = ExtResource("7_8ssed")
+
+[node name="Right_Two" type="Sprite2D" parent="DirectionalQueues/Rights"]
+position = Vector2(1493, 217.00002)
+scale = Vector2(0.66753924, 0.59792286)
+texture = ExtResource("7_8ssed")
+
+[node name="Right_Three" type="Sprite2D" parent="DirectionalQueues/Rights"]
+position = Vector2(1880.0001, 317.00003)
+scale = Vector2(0.66753924, 0.59792286)
+texture = ExtResource("7_8ssed")
+script = ExtResource("15_2513i")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="DirectionalQueues/Rights/Right_Three"]
+rect = Rect2(-86.886475, -165.57327, 185.75684, 339.5087)
+
+[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="DirectionalQueues/Rights/Right_Three"]
+rect = Rect2(-88.38452, -163.90082, 188.75293, 337.83624)
+
+[node name="Lefts" type="Node2D" parent="DirectionalQueues"]
+visible = false
+
+[node name="Left_One" type="Sprite2D" parent="DirectionalQueues/Lefts"]
+position = Vector2(713.00006, 171.00002)
+scale = Vector2(0.6832461, 0.61869437)
+texture = ExtResource("8_svb6o")
+script = ExtResource("16_kr0ic")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="DirectionalQueues/Lefts/Left_One"]
+position = Vector2(-395.1725, -158.3981)
+scale = Vector2(1.4636016, 1.616307)
+rect = Rect2(183, -10, 158, 218)
+
+[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="DirectionalQueues/Lefts/Left_One"]
+rect = Rect2(-127.333374, -174.56119, 231.24902, 352.35495)
+
+[node name="Left_Two" type="Sprite2D" parent="DirectionalQueues/Lefts"]
+position = Vector2(1200, 206)
+scale = Vector2(0.6832461, 0.61869437)
+texture = ExtResource("8_svb6o")
+
+[node name="Left_Three" type="Sprite2D" parent="DirectionalQueues/Lefts"]
+position = Vector2(1611, 300)
+scale = Vector2(0.6832461, 0.61869437)
+texture = ExtResource("8_svb6o")
+
+[connection signal="finished" from="Directional_Audio" to="Directional_Audio/Button" method="_on_directional_audio_finished"]
+[connection signal="area_entered" from="Puppet Hand" to="Puppet Hand" method="_on_area_entered"]
+[connection signal="pressed" from="Puppet Hand/Winner/Winner_Button" to="Puppet Hand" method="_on_winner_button_pressed"]
+[connection signal="finished" from="Puppet Hand/Loser" to="Directional_Audio/Button" method="_on_loser_finished"]
+[connection signal="pressed" from="Puppet Hand/Loser/Loser_Button" to="Puppet Hand" method="_on_loser_button_pressed"]
+[connection signal="area_entered" from="DirectionalQueues/Right_Hurtbox" to="Puppet Hand" method="_on_right_hurtbox_area_entered"]
+[connection signal="area_entered" from="DirectionalQueues/Right_Hurtbox" to="DirectionalQueues/Rights/Right_Three" method="_on_right_hurtbox_area_entered"]
+[connection signal="screen_entered" from="DirectionalQueues/Lefts/Left_One/VisibleOnScreenNotifier2D" to="DirectionalQueues/Lefts/Left_One" method="_on_visible_on_screen_notifier_2d_screen_entered"]
+[connection signal="screen_exited" from="DirectionalQueues/Lefts/Left_One/VisibleOnScreenNotifier2D" to="DirectionalQueues/Lefts/Left_One" method="_on_visible_on_screen_notifier_2d_screen_exited"]

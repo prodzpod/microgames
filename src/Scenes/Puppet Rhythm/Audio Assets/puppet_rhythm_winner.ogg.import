@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cpxh7gp87mvv6"
+path="res://.godot/imported/puppet_rhythm_winner.ogg-8c9489eae0f3333ea13f85c577e28aae.oggvorbisstr"
+
+[deps]
+
+source_file="res://Scenes/Puppet Rhythm/Audio Assets/puppet_rhythm_winner.ogg"
+dest_files=["res://.godot/imported/puppet_rhythm_winner.ogg-8c9489eae0f3333ea13f85c577e28aae.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

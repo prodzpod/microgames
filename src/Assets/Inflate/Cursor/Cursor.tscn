@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://dmg473aoila1a"]
+
+[ext_resource type="Script" uid="uid://c6wtfwd2vrwok" path="res://Assets/Inflate/Cursor/Cursor.gd" id="1_uhn5g"]
+[ext_resource type="Texture2D" uid="uid://cesbmyv2134is" path="res://Assets/Inflate/GothicCursor-1.png" id="2_kib78"]
+[ext_resource type="FontFile" uid="uid://bqwh04toy5dvw" path="res://Assets/Inflate/fonts/pc-9800.ttf" id="3_20r3c"]
+
+[sub_resource type="Theme" id="Theme_ccb11"]
+default_font = ExtResource("3_20r3c")
+
+[node name="Cursor" type="Node2D" unique_id=904904663]
+script = ExtResource("1_uhn5g")
+
+[node name="Cursor" type="Sprite2D" parent="." unique_id=1188904146]
+position = Vector2(0.78571427, 1.3928571)
+scale = Vector2(0.2142857, 0.2142857)
+texture = ExtResource("2_kib78")
+offset = Vector2(78, 120)
+region_enabled = true
+region_rect = Rect2(50.66638, 4.333336, 154.66663, 239.33334)
+
+[node name="Name" type="RichTextLabel" parent="." unique_id=1263363]
+offset_left = -43.0
+offset_top = 45.0
+offset_right = 87.0
+offset_bottom = 102.0
+pivot_offset = Vector2(3, 1)
+theme = SubResource("Theme_ccb11")
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 1
+theme_override_font_sizes/normal_font_size = 8
+text = "AAAAA"
+fit_content = true
+tab_size = 2
+horizontal_alignment = 1

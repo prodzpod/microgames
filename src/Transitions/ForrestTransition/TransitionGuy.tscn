@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://c4vepciptjlrg"]
+
+[ext_resource type="Script" uid="uid://bhoih2u2p6r7k" path="res://Transitions/ForrestTransition/ForrestTransition.gd" id="1_1ccan"]
+[ext_resource type="SpriteFrames" uid="uid://cknsayobh5nry" path="res://Transitions/ForrestTransition/ForrestTransition.tres" id="2_dd5xa"]
+
+[node name="TransitionGuy" type="ColorRect"]
+script = ExtResource("1_1ccan")
+animation = "Guy"
+metadata/_custom_type_script = "uid://dj62eqoj7cwv5"
+
+[node name="Sprite" type="AnimatedSprite2D" parent="."]
+sprite_frames = ExtResource("2_dd5xa")
+animation = &"Star"

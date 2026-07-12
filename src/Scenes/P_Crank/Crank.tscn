@@ -1,0 +1,75 @@
+[gd_scene load_steps=6 format=3 uid="uid://c67q3u0ems858"]
+
+[ext_resource type="Script" uid="uid://b6v7p87uj45mt" path="res://Scenes/P_Crank/Crank.gd" id="1_6xmv6"]
+[ext_resource type="Script" uid="uid://dvdvsbrigyhb0" path="res://Scenes/P_Catch/TilingBackground.gd" id="2_mgl3d"]
+[ext_resource type="Texture2D" uid="uid://d18h6j4j48ivp" path="res://Scenes/P_Crank/bg.png" id="3_b03gb"]
+[ext_resource type="Texture2D" uid="uid://c5nbkhlknvp68" path="res://Scenes/P_Crank/crank.png" id="4_mhhuc"]
+[ext_resource type="Texture2D" uid="uid://crit5842xl3hx" path="res://Scenes/P_Crank/arrow.png" id="5_mgl3d"]
+
+[node name="Crank" type="Node2D"]
+script = ExtResource("1_6xmv6")
+verb = "Crank!"
+time = 12.0
+metadata/_custom_type_script = "uid://dsedaxqwgt06j"
+
+[node name="BG" type="ColorRect" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+rotation = 0.2617994
+color = Color(1, 0.65882355, 0.36862746, 1)
+script = ExtResource("2_mgl3d")
+color2 = Color(0.85008085, 0.588387, 0.28090516, 1)
+square_size = 128.0
+speed = Vector2(-12, 3)
+
+[node name="BG2" type="TextureRect" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -225.5
+offset_top = -231.5
+offset_right = 225.5
+offset_bottom = 231.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_b03gb")
+
+[node name="Camera" type="Camera2D" parent="."]
+
+[node name="Crank" type="TextureRect" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -225.5
+offset_top = -231.5
+offset_right = 225.5
+offset_bottom = 231.5
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(225.5, 231.5)
+texture = ExtResource("4_mhhuc")
+
+[node name="Arrow" type="TextureRect" parent="."]
+offset_left = -240.0
+offset_top = -639.0
+offset_right = 211.0
+offset_bottom = -176.0
+pivot_offset = Vector2(225.5, 231.5)
+texture = ExtResource("5_mgl3d")
+
+[node name="Amount" type="RichTextLabel" parent="."]
+offset_left = 354.0
+offset_top = -504.0
+offset_right = 922.0
+offset_bottom = -351.0
+bbcode_enabled = true
+horizontal_alignment = 2

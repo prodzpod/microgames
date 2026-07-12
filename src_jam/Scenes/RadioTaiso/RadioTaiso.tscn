@@ -1,0 +1,400 @@
+[gd_scene format=3 uid="uid://dde7v2b662nar"]
+
+[ext_resource type="Script" uid="uid://bqhuij4y4vugq" path="res://Scenes/RadioTaiso/RadioTaiso.gd" id="1_usiqy"]
+[ext_resource type="Script" uid="uid://tlj0e7dds3c4" path="res://Scenes/RadioTaiso/instructor.gd" id="2_lxdca"]
+[ext_resource type="Shader" uid="uid://c2w42d6p5c8c" path="res://Scenes/RadioTaiso/assets/baba.gdshader" id="2_umfqu"]
+[ext_resource type="Texture2D" uid="uid://du15jaumoe12o" path="res://Scenes/RadioTaiso/assets/instructor/instr_0000.png" id="3_os6g5"]
+[ext_resource type="Texture2D" uid="uid://b2lcb4cgvjpof" path="res://Scenes/RadioTaiso/assets/instructor/instr_0003.png" id="4_ra75n"]
+[ext_resource type="Texture2D" uid="uid://cc0lk4rdjr3lt" path="res://Scenes/RadioTaiso/assets/instructor/instr_0023.png" id="5_xvq40"]
+[ext_resource type="Texture2D" uid="uid://ctv7vyfxcqs3b" path="res://Scenes/RadioTaiso/assets/instructor/instr_0024.png" id="6_eis8q"]
+[ext_resource type="Texture2D" uid="uid://cgv7a2kqn7x4q" path="res://Scenes/RadioTaiso/assets/instructor/instr_0025.png" id="7_rfome"]
+[ext_resource type="Texture2D" uid="uid://bi02jg5owi636" path="res://Scenes/RadioTaiso/assets/instructor/instr_0019.png" id="8_80qxp"]
+[ext_resource type="Texture2D" uid="uid://cqhwajgoowwfw" path="res://Scenes/RadioTaiso/assets/instructor/instr_0020.png" id="9_bxjfe"]
+[ext_resource type="Texture2D" uid="uid://213hmro7lccb" path="res://Scenes/RadioTaiso/assets/instructor/instr_0021.png" id="10_q2w2v"]
+[ext_resource type="Texture2D" uid="uid://d1k5hjj7kgxg" path="res://Scenes/RadioTaiso/assets/instructor/instr_0027.png" id="11_3pyib"]
+[ext_resource type="Texture2D" uid="uid://dmoxsrkbj0yb5" path="res://Scenes/RadioTaiso/assets/instructor/instr_0028.png" id="12_kw644"]
+[ext_resource type="Texture2D" uid="uid://dr43vun838kdt" path="res://Scenes/RadioTaiso/assets/instructor/instr_0029.png" id="13_n7kys"]
+[ext_resource type="Texture2D" uid="uid://24t4cxv47t2t" path="res://Scenes/RadioTaiso/assets/instructor/instr_0015.png" id="16_dm8fk"]
+[ext_resource type="Texture2D" uid="uid://csitn8et5u2ad" path="res://Scenes/RadioTaiso/assets/instructor/instr_0016.png" id="17_jr55h"]
+[ext_resource type="Texture2D" uid="uid://dg558wn4aqel" path="res://Scenes/RadioTaiso/assets/instructor/instr_0017.png" id="18_24l0j"]
+[ext_resource type="Texture2D" uid="uid://byjhfhcs4pna3" path="res://Scenes/RadioTaiso/assets/instructor/instr_0005.png" id="19_2api8"]
+[ext_resource type="Texture2D" uid="uid://eihgxmuia14y" path="res://Scenes/RadioTaiso/assets/instructor/instr_0006.png" id="20_015ju"]
+[ext_resource type="Texture2D" uid="uid://b5jfnyqasvtqj" path="res://Scenes/RadioTaiso/assets/instructor/instr_0008.png" id="21_7uy2q"]
+[ext_resource type="Texture2D" uid="uid://c6veeakv330j3" path="res://Scenes/RadioTaiso/assets/instructor/instr_0041.png" id="22_80qxp"]
+[ext_resource type="Texture2D" uid="uid://cbyet0qkslqya" path="res://Scenes/RadioTaiso/assets/instructor/instr_0009.png" id="22_acbua"]
+[ext_resource type="Texture2D" uid="uid://bheyxmweu25ie" path="res://Scenes/RadioTaiso/assets/instructor/instr_0011.png" id="23_d3qrl"]
+[ext_resource type="Texture2D" uid="uid://70vdpayax48n" path="res://Scenes/RadioTaiso/assets/instructor/instr_0012.png" id="24_rbcxx"]
+[ext_resource type="Texture2D" uid="uid://bstxwklqbfiek" path="res://Scenes/RadioTaiso/assets/instructor/instr_0013.png" id="25_bdyjf"]
+[ext_resource type="Texture2D" uid="uid://dhmko7lbf5upn" path="res://Scenes/RadioTaiso/assets/instructor/instr_0031.png" id="26_21rsb"]
+[ext_resource type="Texture2D" uid="uid://c3hnx6skm3i3q" path="res://Scenes/RadioTaiso/assets/instructor/instr_0032.png" id="27_o6jnd"]
+[ext_resource type="Texture2D" uid="uid://cllfwm5j0hk5a" path="res://Scenes/RadioTaiso/assets/instructor/instr_0033.png" id="28_xvyo1"]
+[ext_resource type="Texture2D" uid="uid://bouy3phmhprf0" path="res://Scenes/RadioTaiso/assets/instructor/instr_0034.png" id="29_051no"]
+[ext_resource type="Texture2D" uid="uid://dfw8tfr5sjput" path="res://Scenes/RadioTaiso/assets/bar.png" id="29_lxdca"]
+[ext_resource type="Texture2D" uid="uid://w7aliey1idyd" path="res://Scenes/RadioTaiso/assets/instructor/instr_0037.png" id="30_bxjfe"]
+[ext_resource type="Texture2D" uid="uid://chbo5pwtmjvtl" path="res://Scenes/RadioTaiso/assets/draw.png" id="30_xvq40"]
+[ext_resource type="Texture2D" uid="uid://brkj7mpbwongl" path="res://Scenes/RadioTaiso/assets/wait.png" id="31_eis8q"]
+[ext_resource type="Texture2D" uid="uid://dgn61jfsun8gb" path="res://Scenes/RadioTaiso/assets/instructor/instr_0038.png" id="31_q2w2v"]
+[ext_resource type="Shader" uid="uid://bnu3y7ya2wqwo" path="res://Scenes/RadioTaiso/assets/wavebg.gdshader" id="35_q2w2v"]
+[ext_resource type="AudioStream" uid="uid://b0gisulcmj8yh" path="res://Scenes/RadioTaiso/assets/chime.ogg" id="37_n7kys"]
+[ext_resource type="AudioStream" uid="uid://bo6vwu4442njl" path="res://Scenes/RadioTaiso/assets/buzzer.ogg" id="38_syg24"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_bvd5k"]
+shader = ExtResource("2_umfqu")
+shader_parameter/interval = 0.5
+shader_parameter/timeDelay = 0.0
+shader_parameter/intensityX = 4.0
+shader_parameter/intensityY = 4.0
+shader_parameter/seed = 42.0
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_a4fqu"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_ra75n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_xvq40")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_eis8q")
+}, {
+"duration": 2.0,
+"texture": ExtResource("7_rfome")
+}],
+"loop": false,
+"name": &"V",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_ra75n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_80qxp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_bxjfe")
+}, {
+"duration": 2.0,
+"texture": ExtResource("10_q2w2v")
+}],
+"loop": false,
+"name": &"caret",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_ra75n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_3pyib")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_kw644")
+}, {
+"duration": 2.0,
+"texture": ExtResource("13_n7kys")
+}],
+"loop": false,
+"name": &"circle",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_os6g5")
+}],
+"loop": true,
+"name": &"default",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_ra75n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_dm8fk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_jr55h")
+}, {
+"duration": 2.0,
+"texture": ExtResource("18_24l0j")
+}],
+"loop": false,
+"name": &"left",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_ra75n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_2api8")
+}, {
+"duration": 2.0,
+"texture": ExtResource("20_015ju")
+}],
+"loop": false,
+"name": &"lineH",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_ra75n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_7uy2q")
+}, {
+"duration": 2.0,
+"texture": ExtResource("22_acbua")
+}],
+"loop": false,
+"name": &"lineV",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 2.0,
+"texture": ExtResource("22_80qxp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_os6g5")
+}],
+"loop": false,
+"name": &"lose",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_ra75n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_d3qrl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_rbcxx")
+}, {
+"duration": 2.0,
+"texture": ExtResource("25_bdyjf")
+}],
+"loop": false,
+"name": &"right",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.5,
+"texture": ExtResource("3_os6g5")
+}],
+"loop": false,
+"name": &"startup",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_ra75n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_21rsb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_o6jnd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_xvyo1")
+}, {
+"duration": 1.5,
+"texture": ExtResource("29_051no")
+}],
+"loop": false,
+"name": &"triangle",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("30_bxjfe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_q2w2v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_bxjfe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_q2w2v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_bxjfe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_q2w2v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_bxjfe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_q2w2v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_os6g5")
+}],
+"loop": false,
+"name": &"win",
+"speed": 4.0
+}]
+
+[sub_resource type="Animation" id="Animation_eis8q"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, -12)]
+}
+
+[sub_resource type="Animation" id="Animation_xvq40"]
+resource_name = "float"
+length = 4.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2, 4.0333333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(0, -12), Vector2(0, -28), Vector2(0, -12)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_rfome"]
+_data = {
+&"RESET": SubResource("Animation_eis8q"),
+&"float": SubResource("Animation_xvq40")
+}
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_3pyib"]
+shader = ExtResource("35_q2w2v")
+shader_parameter/color1 = Color(0.9411765, 0.88235295, 0.6784314, 1)
+shader_parameter/color2 = Color(0.9073889, 0.8164363, 0.7443145, 1)
+shader_parameter/count = 4.0
+shader_parameter/speed = 1.0
+shader_parameter/amp = 0.1
+shader_parameter/freq = 1.0
+
+[node name="root" type="Node2D" unique_id=1567176020]
+script = ExtResource("1_usiqy")
+game_gesture_count = 4
+verb = "Copy the pose!"
+time = 20.0
+metadata/_custom_type_script = "uid://dsedaxqwgt06j"
+
+[node name="offset" type="Node2D" parent="." unique_id=1396674875]
+position = Vector2(-960, -540)
+
+[node name="instructor" type="Node2D" parent="offset" unique_id=543779655]
+script = ExtResource("2_lxdca")
+
+[node name="instr_sprite" type="AnimatedSprite2D" parent="offset/instructor" unique_id=1872428880]
+material = SubResource("ShaderMaterial_bvd5k")
+position = Vector2(960, 440)
+scale = Vector2(0.9, 0.9)
+sprite_frames = SubResource("SpriteFrames_a4fqu")
+animation = &"win"
+autoplay = "startup"
+frame = 8
+frame_progress = 1.0
+
+[node name="bar" type="TextureRect" parent="offset/instructor" unique_id=942141878]
+offset_top = -12.0
+offset_right = 1920.0
+offset_bottom = 1068.0
+mouse_filter = 2
+texture = ExtResource("29_lxdca")
+
+[node name="gesture_box" type="HBoxContainer" parent="offset/instructor/bar" unique_id=269827470]
+custom_minimum_size = Vector2(0.025, 0)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -410.0
+offset_top = -222.0
+offset_right = 410.0
+offset_bottom = -62.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+
+[node name="bar_anim" type="AnimationPlayer" parent="offset/instructor/bar" unique_id=1341132818]
+libraries/ = SubResource("AnimationLibrary_rfome")
+autoplay = &"float"
+
+[node name="drawings" type="Node2D" parent="offset" unique_id=1730702533]
+
+[node name="ui" type="Control" parent="offset" unique_id=1680064844]
+custom_minimum_size = Vector2(1920, 1080)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+mouse_filter = 2
+
+[node name="draw" type="TextureRect" parent="offset/ui" unique_id=1064213774]
+visible = false
+layout_mode = 0
+offset_left = 621.0
+offset_top = 47.0
+offset_right = 1281.0
+offset_bottom = 269.0
+pivot_offset = Vector2(330, 111)
+mouse_filter = 2
+texture = ExtResource("30_xvq40")
+
+[node name="wait" type="TextureRect" parent="offset/ui" unique_id=1195136345]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 43.0
+offset_right = 668.0
+offset_bottom = 265.0
+mouse_filter = 2
+texture = ExtResource("31_eis8q")
+
+[node name="bg" type="ColorRect" parent="offset/ui" unique_id=1181935829]
+z_index = -1
+z_as_relative = false
+material = SubResource("ShaderMaterial_3pyib")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.8901961, 0.80784315, 0.5529412, 1)
+
+[node name="sfx" type="Node" parent="." unique_id=1734140438]
+
+[node name="sfx_chime" type="AudioStreamPlayer" parent="sfx" unique_id=856883139]
+stream = ExtResource("37_n7kys")
+volume_db = -6.0
+
+[node name="sfx_buzzer" type="AudioStreamPlayer" parent="sfx" unique_id=1071554260]
+stream = ExtResource("38_syg24")
+volume_db = -9.0
+
+[node name="sfx_music" type="AudioStreamPlayer" parent="sfx" unique_id=769997750]
+volume_db = -24.0
+autoplay = true
+
+[node name="Camera" type="Camera2D" parent="." unique_id=1709357229]
+
+[connection signal="animation_finished" from="offset/instructor/instr_sprite" to="offset/instructor" method="_on_instr_sprite_animation_finished"]

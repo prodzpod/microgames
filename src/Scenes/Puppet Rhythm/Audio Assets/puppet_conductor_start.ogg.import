@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bo6hfvwiib3nx"
+path="res://.godot/imported/puppet_conductor_start.ogg-5e570d3e1d45ab42c11a056e9326f59c.oggvorbisstr"
+
+[deps]
+
+source_file="res://Scenes/Puppet Rhythm/Audio Assets/puppet_conductor_start.ogg"
+dest_files=["res://.godot/imported/puppet_conductor_start.ogg-5e570d3e1d45ab42c11a056e9326f59c.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

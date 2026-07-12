@@ -1,0 +1,26 @@
+[gd_scene load_steps=2 format=3 uid="uid://cs1be6ipdw5rw"]
+
+[ext_resource type="Script" uid="uid://cw2m1ovtedynq" path="res://Scenes/ClickOnTheScreen/ClickOnTheScreen.gd" id="1_j1su0"]
+
+[node name="ClickOnTheScreen" type="Node2D"]
+script = ExtResource("1_j1su0")
+verb = "Click on the screen!"
+time = 10.0
+ljam_compatible = false
+metadata/_custom_type_script = "uid://dsedaxqwgt06j"
+
+[node name="BG" type="ColorRect" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -960.0
+offset_top = -540.0
+offset_right = 960.0
+offset_bottom = 540.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.30088788, 0.5463293, 0.35542086, 1)
+
+[node name="Camera" type="Camera2D" parent="."]

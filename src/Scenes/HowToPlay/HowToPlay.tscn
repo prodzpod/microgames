@@ -1,0 +1,40 @@
+[gd_scene load_steps=2 format=3 uid="uid://b1nl06rtmm6my"]
+
+[ext_resource type="Script" uid="uid://dsedaxqwgt06j" path="res://Microgame.gd" id="1_wbcyv"]
+
+[node name="HowToPlay" type="Node2D"]
+script = ExtResource("1_wbcyv")
+verb = "Learn!"
+time = 5.0
+ljam_compatible = false
+metadata/_custom_type_script = "uid://dsedaxqwgt06j"
+
+[node name="BG" type="ColorRect" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -960.0
+offset_top = -540.0
+offset_right = 960.0
+offset_bottom = 540.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.5789268, 0.4585346, 0.27439106, 1)
+
+[node name="Camera" type="Camera2D" parent="."]
+
+[node name="Title" type="RichTextLabel" parent="."]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -494.0
+offset_top = -480.0
+offset_right = 494.0
+offset_bottom = -336.0
+grow_horizontal = 2
+bbcode_enabled = true
+text = "[font_size=72]How To Play"
+horizontal_alignment = 1
+vertical_alignment = 1

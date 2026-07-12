@@ -1,0 +1,178 @@
+[gd_scene load_steps=15 format=3 uid="uid://dfh8osfd1ly1o"]
+
+[ext_resource type="Script" uid="uid://byhfqcvqtvs6b" path="res://Scenes/Puppet Rhythm/Puppet Rhythm.gd" id="6_r0813"]
+[ext_resource type="Texture2D" uid="uid://dplrkneye77ns" path="res://Scenes/Puppet Rhythm/Visual Assets/puppet on hand.png" id="11_iw61u"]
+[ext_resource type="Texture2D" uid="uid://dqvvlbv7ejc3o" path="res://Scenes/Puppet Rhythm/Visual Assets/Illustration9877.png" id="12_32fck"]
+[ext_resource type="Texture2D" uid="uid://bqnmvghwigs4t" path="res://Scenes/Puppet Rhythm/Visual Assets/Illustration4653.png" id="13_a7wpk"]
+[ext_resource type="Texture2D" uid="uid://d0xy3d0swx7dg" path="res://Scenes/Puppet Rhythm/Visual Assets/Illustration9877_2.png" id="14_x66ee"]
+[ext_resource type="Texture2D" uid="uid://3tifhvpo60im" path="res://Scenes/Puppet Rhythm/Visual Assets/Illustration490.png" id="15_boh7e"]
+[ext_resource type="Texture2D" uid="uid://c12lemnv0mcr1" path="res://Scenes/Puppet Rhythm/Visual Assets/directional_manpu.png" id="16_t50x6"]
+[ext_resource type="Texture2D" uid="uid://du68muyj3bb8v" path="res://Scenes/Puppet Rhythm/Visual Assets/directional_manpu_flip.png" id="18_rmmv8"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0diat"]
+size = Vector2(377.5061, 1834.685)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_07op2"]
+size = Vector2(610.3218, 1864.4102)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_b504s"]
+size = Vector2(442, 587)
+
+[sub_resource type="Animation" id="Animation_ukidh"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_nv27l"]
+resource_name = "fade"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 1), Color(0, 0, 0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ljjq6"]
+_data = {
+&"RESET": SubResource("Animation_ukidh"),
+&"fade": SubResource("Animation_nv27l")
+}
+
+[node name="Puppet Rhythm" type="Node2D"]
+script = ExtResource("6_r0813")
+time = 10.0
+metadata/_custom_type_script = "uid://dsedaxqwgt06j"
+
+[node name="The Stage" type="Sprite2D" parent="."]
+z_index = -1
+position = Vector2(-1.5, 2.5)
+scale = Vector2(1.0026042, 1.0138888)
+texture = ExtResource("12_32fck")
+
+[node name="The Curtain" type="Sprite2D" parent="The Stage"]
+position = Vector2(30, -1)
+scale = Vector2(1.0270833, 1.0074074)
+texture = ExtResource("13_a7wpk")
+
+[node name="Black Background" type="Sprite2D" parent="The Stage/The Curtain"]
+show_behind_parent = true
+z_index = -2
+position = Vector2(-32.612946, -0.4758072)
+scale = Vector2(0.9741418, 0.98992753)
+texture = ExtResource("14_x66ee")
+
+[node name="Audience 3" type="Sprite2D" parent="The Stage/The Curtain/Black Background"]
+position = Vector2(804, 3)
+scale = Vector2(0.26018518, 0.25677082)
+texture = ExtResource("15_boh7e")
+
+[node name="Audience 1" type="Sprite2D" parent="The Stage/The Curtain/Black Background"]
+position = Vector2(-89, -142)
+scale = Vector2(0.26018518, 0.25677082)
+texture = ExtResource("15_boh7e")
+
+[node name="Audience 2" type="Sprite2D" parent="The Stage/The Curtain/Black Background"]
+z_index = 1
+position = Vector2(389, -106)
+scale = Vector2(0.26018518, 0.25677082)
+texture = ExtResource("15_boh7e")
+
+[node name="DirectionalQueues" type="Node2D" parent="."]
+
+[node name="Right_Hurtbox" type="Area2D" parent="DirectionalQueues"]
+position = Vector2(920, -223)
+scale = Vector2(0.6675393, 0.59792286)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DirectionalQueues/Right_Hurtbox"]
+visibility_layer = 0
+position = Vector2(-64.41553, 377.13898)
+shape = SubResource("RectangleShape2D_0diat")
+
+[node name="Left_Hurtbox" type="Area2D" parent="DirectionalQueues"]
+position = Vector2(-250, -372.00003)
+scale = Vector2(0.6832461, 0.61869437)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DirectionalQueues/Left_Hurtbox"]
+visibility_layer = 0
+position = Vector2(-761.80457, 645.31055)
+shape = SubResource("RectangleShape2D_07op2")
+
+[node name="Rights" type="Node2D" parent="DirectionalQueues"]
+visible = false
+position = Vector2(-960, -540)
+
+[node name="Right_One" type="Sprite2D" parent="DirectionalQueues/Rights"]
+position = Vector2(1015.00006, 185.00002)
+scale = Vector2(0.66753924, 0.59792286)
+texture = ExtResource("16_t50x6")
+
+[node name="Right_Two" type="Sprite2D" parent="DirectionalQueues/Rights"]
+position = Vector2(1493, 217.00002)
+scale = Vector2(0.66753924, 0.59792286)
+texture = ExtResource("16_t50x6")
+
+[node name="Right_Three" type="Sprite2D" parent="DirectionalQueues/Rights"]
+position = Vector2(1880.0001, 317.00003)
+scale = Vector2(0.66753924, 0.59792286)
+texture = ExtResource("16_t50x6")
+
+[node name="Lefts" type="Node2D" parent="DirectionalQueues"]
+visible = false
+position = Vector2(-967, -540)
+
+[node name="Left_One" type="Sprite2D" parent="DirectionalQueues/Lefts"]
+position = Vector2(713.00006, 171.00002)
+scale = Vector2(0.6832461, 0.61869437)
+texture = ExtResource("18_rmmv8")
+
+[node name="Left_Two" type="Sprite2D" parent="DirectionalQueues/Lefts"]
+position = Vector2(1200, 206)
+scale = Vector2(0.6832461, 0.61869437)
+texture = ExtResource("18_rmmv8")
+
+[node name="Left_Three" type="Sprite2D" parent="DirectionalQueues/Lefts"]
+position = Vector2(1611, 300)
+scale = Vector2(0.6832461, 0.61869437)
+texture = ExtResource("18_rmmv8")
+
+[node name="Puppet Hand" type="Area2D" parent="."]
+position = Vector2(466, 518)
+
+[node name="HitBox" type="CollisionShape2D" parent="Puppet Hand"]
+light_mask = 0
+position = Vector2(-90, -520.5)
+shape = SubResource("RectangleShape2D_b504s")
+
+[node name="Sprite2D" type="Sprite2D" parent="Puppet Hand"]
+position = Vector2(-236, 551)
+texture = ExtResource("11_iw61u")
+
+[node name="Fade" type="ColorRect" parent="."]
+offset_left = -986.0
+offset_top = -563.0
+offset_right = 989.0
+offset_bottom = 536.0
+mouse_filter = 2
+color = Color(0, 0, 0, 0)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Fade"]
+libraries = {
+&"": SubResource("AnimationLibrary_ljjq6")
+}
+autoplay = "new_animation"
